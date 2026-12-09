@@ -1,9 +1,22 @@
 {
   "version": "5",
+  "specifiers": {
+    "jsr:@hono/hono@5": "5.0.0"
+  },
+  "jsr": {
+    "@hono/hono@5.0.0": {
+      "integrity": "5cc4442b712ba578691ad1423b861485791e3d7f402001c64598c0e90dd478ac"
+    }
+  },
   "remote": {
     "https://cdn.jsdelivr.net/gh/codeforkosen/Kakomimasu@v2.0.1/mod.ts": "f1a9e32801c5233bac5f0b167da234af6ac194b3d7f3c1ae38dbae3453074662",
     "https://cdn.jsdelivr.net/gh/codeforkosen/Kakomimasu@v2.0.1/src/Kakomimasu.ts": "df9dae3df886edc7dfd2f48b49818c89d3d9d4f201adb34644a02f88edf9d53d",
     "https://cdn.jsdelivr.net/gh/codeforkosen/Kakomimasu@v2.0.1/src/json_type.ts": "1a864fc71fae614916c2abd54701fdc36ff9c44fd29737fa61dcba3838c357dc",
     "https://cdn.jsdelivr.net/gh/codeforkosen/Kakomimasu@v2.0.1/src/util.ts": "a72707b7478e6c45703b7875d1caf46f44a476ea0e9cff02a32c2b56f570e5b9"
+  },
+  "workspace": {
+    "dependencies": [
+      "jsr:@hono/hono@5"
+    ]
   }
 }
