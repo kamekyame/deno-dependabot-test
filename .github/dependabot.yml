@@ -1,9 +1,8 @@
 version: 2
 registries:
   jsdelivr:
-    type: npm-registry
-    url: https://cdn.jsdelivr.net/gh/codeforkosen/Kakomimasu
-    token: ${{secrets.JSDELIVR_ANONYMOUS_TOKEN}}
+    type: maven-repository
+    url: https://cdn.jsdelivr.net
 updates:
   - package-ecosystem: "deno" # See documentation for possible values
     directory: "/" # Location of package manifests
