@@ -3,8 +3,11 @@ registries:
   jsdelivr:
     type: npm-registry
     url: https://cdn.jsdelivr.net/gh/codeforkosen/Kakomimasu
+    token: ""
 updates:
   - package-ecosystem: "deno" # See documentation for possible values
     directory: "/" # Location of package manifests
+    registries:
+      - jsdelivr
     schedule:
       interval: "weekly"
