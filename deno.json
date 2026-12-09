@@ -3,7 +3,7 @@
     "dev": "deno run --watch main.ts"
   },
   "imports": {
-    "@hono/hono": "jsr:@hono/hono@^5.0.0",
+    "@std/assert": "jsr:@std/assert@1.0.18",
     "kkmm-core": "https://cdn.jsdelivr.net/gh/codeforkosen/Kakomimasu@v2.0.1/mod.ts"
   }
 }
