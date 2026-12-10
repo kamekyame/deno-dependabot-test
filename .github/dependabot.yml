@@ -7,6 +7,6 @@ updates:
   - package-ecosystem: "deno" # See documentation for possible values
     directory: "/" # Location of package manifests
     registries:
-      - "*"
+      - kkmm-core
     schedule:
       interval: "weekly"
