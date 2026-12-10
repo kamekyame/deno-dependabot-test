@@ -1,12 +1,12 @@
 version: 2
 registries:
-  jsdelivr:
+  kkmm-core:
     type: maven-repository
-    url: https://cdn.jsdelivr.net
+    url: https://cdn.jsdelivr.net/gh/codeforkosen/Kakomimasu
 updates:
   - package-ecosystem: "deno" # See documentation for possible values
     directory: "/" # Location of package manifests
     registries:
-      - jsdelivr
+      - "*"
     schedule:
       interval: "weekly"
